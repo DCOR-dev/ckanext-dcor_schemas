@@ -13,6 +13,8 @@
  - setup: specify the license as SPDX expression (license tables in
    `pyproject.toml` are deprecated)
  - setup: remove patterns that do not match any files from `MANIFEST.in`
+ - tests: set `consider_namespace_packages` for pytest, so the tests are
+   imported as part of the `ckanext` namespace package
  - ref: use `Session.get` instead of the legacy `Query.get`
  - tests: use Redis 7 in CI (CKAN 2.12 requires Redis >= 6)
 1.3.0
